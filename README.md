@@ -1,2 +1,2 @@
 # Habit-Tracker
-Habit Tracking application:
+Job Tracking application:
